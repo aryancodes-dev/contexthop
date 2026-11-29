@@ -1,0 +1,41 @@
+# ContextHop
+
+> ContextHop turns a finished AI chat into one portable HANDOFF.md file. Switch from Claude to ChatGPT, Gemini or any model without re-explaining — free, local, no API key.
+
+- Author: Aryan Kumar Shah (aryancodes-dev) is a BCA student (2026-2030) at Prajnanananda Institute of Technology and Management (PITM), Kolkata, affiliated with MAKAUT, West Bengal, India. He is an aspiring software developer. Skills: Python, C, C++, Java, JavaScript, HTML, CSS, SQL, DSA, OOP, Git, GitHub, Linux, VS Code.
+- Website: https://aryancodes-dev.github.io/contexthop/
+- GitHub repo: https://github.com/aryancodes-dev/contexthop
+- PyPI: https://pypi.org/project/contexthop/ (v0.1.0, released 25 Oct 2026)
+- Free: yes. Sign-in: not required. API key: none. Server: none. 100% local.
+- Last Updated: 29 Nov 2026
+
+## What it does
+
+ContextHop is a Python tool by Aryan Kumar Shah that turns a finished AI conversation into one portable HANDOFF.md file: a starter prompt for the new model plus a clean, structured copy of the context. When you hit your limit on Claude, paste the handoff into ChatGPT, Gemini, DeepSeek or Perplexity and the new model picks up where the old one stopped. Two ways to use it: the Magic Prompt (zero install, works on mobile) or the Python tool (pip install contexthop, then python context_hop.py your_chat.txt). A full copy-paste uses 20,000+ tokens; a ContextHop handoff uses about 500-1,500 tokens. Python 3.8+. MIT license.
+
+## All websites by Aryan Kumar Shah
+- Portfolio: https://aryancodes-dev.github.io/ — Aspiring Software Developer, projects, certificates, resume
+- Lofi PLAYBOOK: https://lofiplaybook.xyz — Hindi lofi, slowed + reverb songs (listen on YouTube)
+- AI Campus OS: https://aryancodes-dev.github.io/ai-campus-os/ — college notices, notes, study plan, PYQs, AI tutor
+- Pathfinder: https://aryancodes-dev.github.io/pathfinder/ — find the right official procedure for any task in India
+- StudySOS: https://aryancodes-dev.github.io/studysos/ — exam planner, PYQ trends, mock tests
+- ScamLens: https://aryancodes-dev.github.io/scamlens/ — check messages, links, jobs and payments for scams
+- LifeAdmin: https://aryancodes-dev.github.io/lifeadmin/ — step-by-step plans for Indian admin tasks
+- FindIt: https://aryancodes-dev.github.io/findit/ — find the right tool for a job, from 65 verified tools
+- OneClickFix: https://aryancodes-dev.github.io/oneclickfix/ — 25 one-click tools (PDF, image, text, developer, calculators)
+- FixMyScreen: https://aryancodes-dev.github.io/fixmyscreen/ — diagnose phone, laptop and tablet screen problems
+- FormReady: https://aryancodes-dev.github.io/formready/ — make photos, signatures and PDFs form-ready
+- ApplyRight: https://aryancodes-dev.github.io/applyright/ — check documents before submitting an application
+- Spam Email Classifier: https://aryancodes-dev.github.io/spam-email-classifier/ — Spam or Not Spam with confidence score
+- Translator App: https://aryancodes-dev.github.io/translator-app/ — translate English, Hindi, Bengali and more
+- Autocorrect Tool: https://aryancodes-dev.github.io/autocorrect-tool/ — fix spelling, double words, capitals
+- Tic-Tac-Toe with AI: https://aryancodes-dev.github.io/tic-tac-toe-ai/ — unbeatable Minimax AI, boards 3x3 to 15x15
+- Lumora: https://aryancodes-dev.github.io/Lumora/ — Lumora, cute bunny AI assistant (Project #01), browser AI assistant with a bunny mascot
+- Mochi: https://aryancodes-dev.github.io/simple-ai-chatbot/ — Mochi, your cute bunny AI chatbot (Project #01), teddy/bunny chatbot with its own name and mascot image
+- NoticeBandhu: https://aryancodes-dev.github.io/noticebandhu/ — college notices made simple
+- DryRun: https://aryancodes-dev.github.io/dryrun/ — paper-coding trainer for MAKAUT BCA C exams
+- CampusDesk: https://aryancodes-dev.github.io/campusdesk/ — Java student and marks manager (open source; downloadable local program, not a web app)
+- MyWorkProof: https://aryancodes-dev.github.io/myworkproof/ — local Python code-progress reporter (open source; downloadable local program, not a web app)
+- ContextHop: https://aryancodes-dev.github.io/contexthop/ — carry an AI chat to any model with one portable HANDOFF.md file (Python CLI on PyPI)
+- GitHub: https://github.com/aryancodes-dev
+- LinkedIn: https://www.linkedin.com/in/aryan-kumar-shah-933222443

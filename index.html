@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ContextHop — Switch AI Models Without Starting Over</title>
+<meta name="description" content="ContextHop turns a finished AI chat into one portable HANDOFF.md file. Switch from Claude to ChatGPT, Gemini or any model — free, local, no API key.">
+<link rel="canonical" href="https://aryancodes-dev.github.io/contexthop/">
+<meta property="og:title" content="ContextHop — Switch AI Models Without Starting Over">
+<meta property="og:description" content="ContextHop turns a finished AI chat into one portable HANDOFF.md file. Switch from Claude to ChatGPT, Gemini or any model — free, local, no API key.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aryancodes-dev.github.io/contexthop/">
+<meta property="og:site_name" content="ContextHop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ContextHop — Switch AI Models Without Starting Over">
+<meta name="twitter:description" content="ContextHop turns a finished AI chat into one portable HANDOFF.md file. Switch from Claude to ChatGPT, Gemini or any model — free, local, no API key.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ContextHop",
+  "description": "ContextHop turns a finished AI chat into one portable HANDOFF.md file. Switch from Claude to ChatGPT, Gemini or any model \u2014 free, local, no API key.",
+  "url": "https://aryancodes-dev.github.io/contexthop/",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "softwareVersion": "0.1.0",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Aryan Kumar Shah",
+    "url": "https://aryancodes-dev.github.io/",
+    "sameAs": [
+      "https://github.com/aryancodes-dev",
+      "https://www.linkedin.com/in/aryan-kumar-shah-933222443",
+      "https://www.youtube.com/@aryancodes_dev",
+      "https://www.instagram.com/aryancodes_dev",
+      "https://x.com/aryancodes_dev"
+    ]
+  }
+}
+</script>
+<link rel="stylesheet" href="style.css">
+<!-- TODO (SXO): Google Analytics 4 — paste your GA4 measurement ID here (G-XXXXXXXXXX) and add the gtag.js snippet. No tracking is active until you do this. Also add the site to Bing Webmaster Tools and submit the sitemap there, and use IndexNow after upload to notify Bing. -->
+<!-- TODO (SXO): privacy-friendly analytics (Plausible/Umami) — optional alternative to Google Analytics 4. No tracking is active until you add it. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ContextHop",
+  "url": "https://aryancodes-dev.github.io/contexthop/",
+  "description": "ContextHop turns a finished AI chat into one portable HANDOFF.md file. Switch from Claude to ChatGPT, Gemini or any model \u2014 free, local, no API key.",
+  "author": {
+    "@type": "Person",
+    "name": "Aryan Kumar Shah",
+    "url": "https://aryancodes-dev.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is ContextHop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ContextHop turns a finished or interrupted AI conversation into one portable HANDOFF.md file: a starter prompt for the new model plus a clean, structured copy of your context. Paste it into the new model and it picks up where the old one stopped."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is ContextHop free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. ContextHop is free, with no API key, no account and no server. Everything runs 100% locally on your own computer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I install ContextHop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Install it with pip install contexthop, or clone the repo and run python context_hop.py your_chat.txt. It creates a HANDOFF.md file \u2014 fill the 3 [EDIT ME] lines, then paste it into the new model."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Magic Prompt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Magic Prompt is the zero-install way to use ContextHop. Before your limit runs out, paste prompts/magic_handoff_prompt.md as your last message on the old model. It writes its own handoff summary, which you paste into the new model. It works on mobile too."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which AI models does ContextHop work with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ContextHop works with transcripts from ChatGPT, Claude, Gemini, DeepSeek and Perplexity, and the handoff can be pasted into any of them."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- AEO: answer-first summary (SEO + GEO + AEO) -->
+<section class="aeo-summary" aria-label="About ContextHop" style="max-width:820px;margin:14px auto;padding:14px 18px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font:400 15px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#1e293b">
+<p style="margin:0">ContextHop is a Python tool by Aryan Kumar Shah that turns a finished AI conversation into one portable HANDOFF.md file, built in 2026. When you hit your limit on Claude, paste the handoff into ChatGPT, Gemini, DeepSeek or Perplexity and the new model picks up where the old one stopped — no re-explaining, no API key, no account, 100% local.</p>
+</section>
+
+<header class="site-header">
+  <div>
+    <h1>ContextHop</h1>
+    <p>Carry an AI chat to any other model — without starting over.</p>
+  </div>
+  <span class="badge">v0.1.0 · Python · MIT</span>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>Hit your limit on Claude? Continue the same work on ChatGPT, Gemini, or any other model.</h2>
+    <p class="lead">ContextHop turns a finished (or interrupted) AI conversation into one portable <code>HANDOFF.md</code> file: a starter prompt for the new model plus a clean, structured copy of your context. Paste it, and the new model picks up where the old one stopped.</p>
+    <div class="cta-row">
+      <a class="btn-primary" href="https://pypi.org/project/contexthop/">Install from PyPI</a>
+      <a class="btn-ghost" href="https://github.com/aryancodes-dev/contexthop">View on GitHub</a>
+    </div>
+    <div class="stats">
+      <div><strong>~500–1,500</strong><span>tokens per handoff</span></div>
+      <div><strong>0</strong><span>API keys needed</span></div>
+      <div><strong>100%</strong><span>local &amp; free</span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>The problem</h2>
+    <p>You spend an hour building something with one AI. Then: <em>“You’ve reached your limit.”</em> You open another model and waste 20 minutes re-explaining the goal, the decisions, the code, and what already failed. Your context should travel with <strong>you</strong>, not stay locked inside one app.</p>
+  </section>
+
+  <section class="card">
+    <h2>Two ways to use it</h2>
+    <h3>Way 1 — The Magic Prompt (zero install, works on mobile)</h3>
+    <p>Before your limit runs out, paste the prompt in <code>prompts/magic_handoff_prompt.md</code> as your last message on the old model. It writes its own handoff summary. Paste that summary into the new model. Done.</p>
+    <h3>Way 2 — The Python tool</h3>
+    <pre><code>pip install contexthop
+# or, from the repo:
+git clone https://github.com/aryancodes-dev/contexthop.git
+cd contexthop
+python context_hop.py your_chat.txt
+# creates HANDOFF.md — fill the 3 [EDIT ME] lines, then paste it in the new model</code></pre>
+    <p>Works with transcripts exported or copied from ChatGPT, Claude, Gemini, DeepSeek and Perplexity. Try the example: <code>python context_hop.py examples/sample_chat.txt</code></p>
+  </section>
+
+  <section class="card">
+    <h2>Why not just copy-paste the whole chat?</h2>
+    <table>
+      <thead><tr><th></th><th>Full copy-paste</th><th>ContextHop handoff</th></tr></thead>
+      <tbody>
+        <tr><td>Tokens on new model</td><td>20,000+</td><td>~500–1,500 (Magic Prompt)</td></tr>
+        <tr><td>New model understands state</td><td>Has to dig through chat</td><td>Goal / decisions / next step up top</td></tr>
+        <tr><td>Works when limit already hit</td><td>Yes, but messy</td><td>Yes — transcript mode</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Roadmap</h2>
+    <ul>
+      <li><strong>v0.1</strong> — Python CLI + Magic Prompt (done)</li>
+      <li><strong>v0.2</strong> — Auto-detect ChatGPT / Claude JSON exports</li>
+      <li><strong>v0.3</strong> — Simple web version (paste chat → download HANDOFF.md)</li>
+      <li><strong>v0.4</strong> — Browser extension (one-click export)</li>
+    </ul>
+    <p>No API key. No account. No server. 100% local and free. Python 3.8+. MIT license.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Made by <strong>Aryan Kumar Shah</strong> · <a href="https://aryancodes-dev.github.io/">Portfolio</a> · <a href="https://github.com/aryancodes-dev/contexthop">GitHub</a> · <a href="https://pypi.org/project/contexthop/">PyPI</a></p>
+</footer>
+<div style="text-align:center;padding:28px 16px 36px;"><a href="https://github.com/aryancodes-dev/contexthop" target="_blank" rel="noopener" style="display:inline-block;background:#24292f;color:#ffffff;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:999px;">&#11088; Star on GitHub</a><p style="font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;color:#666666;margin:10px 0 0;">Like this project? Star it on GitHub — it helps more people find it.</p></div>
+<!-- AEO: FAQ section (SEO + GEO + AEO) -->
+<section class="faq" aria-label="Frequently asked questions" style="max-width:820px;margin:28px auto;padding:18px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;font:400 15px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#1e293b">
+<h2 style="margin:0 0 6px;font-size:20px;color:#0f172a">Frequently asked questions</h2>
+<details style="border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;margin:8px 0;background:#ffffff"><summary style="cursor:pointer;font-weight:600;color:#0f172a">What is ContextHop?</summary><p style="margin:8px 0 0;color:#334155">ContextHop turns a finished or interrupted AI conversation into one portable HANDOFF.md file: a starter prompt for the new model plus a clean, structured copy of your context. Paste it into the new model and it picks up where the old one stopped.</p></details>
+<details style="border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;margin:8px 0;background:#ffffff"><summary style="cursor:pointer;font-weight:600;color:#0f172a">Is ContextHop free?</summary><p style="margin:8px 0 0;color:#334155">Yes. ContextHop is free, with no API key, no account and no server. Everything runs 100% locally on your own computer.</p></details>
+<details style="border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;margin:8px 0;background:#ffffff"><summary style="cursor:pointer;font-weight:600;color:#0f172a">How do I install ContextHop?</summary><p style="margin:8px 0 0;color:#334155">Install it with pip install contexthop, or clone the repo and run python context_hop.py your_chat.txt. It creates a HANDOFF.md file — fill the 3 [EDIT ME] lines, then paste it into the new model.</p></details>
+<details style="border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;margin:8px 0;background:#ffffff"><summary style="cursor:pointer;font-weight:600;color:#0f172a">What is the Magic Prompt?</summary><p style="margin:8px 0 0;color:#334155">The Magic Prompt is the zero-install way to use ContextHop. Before your limit runs out, paste prompts/magic_handoff_prompt.md as your last message on the old model. It writes its own handoff summary, which you paste into the new model. It works on mobile too.</p></details>
+<details style="border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;margin:8px 0;background:#ffffff"><summary style="cursor:pointer;font-weight:600;color:#0f172a">Which AI models does ContextHop work with?</summary><p style="margin:8px 0 0;color:#334155">ContextHop works with transcripts from ChatGPT, Claude, Gemini, DeepSeek and Perplexity, and the handoff can be pasted into any of them.</p></details>
+<p style="font-size:13px;color:#64748b;margin:14px 0 0">Last Updated: 29 Nov 2026 · By Aryan Kumar Shah · <a href="https://github.com/aryancodes-dev/contexthop">View on GitHub</a></p>
+</section>
+</body>
+</html>

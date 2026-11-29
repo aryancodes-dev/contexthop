@@ -1,0 +1,29 @@
+/* ContextHop landing page — restrained, portfolio-style */
+* { box-sizing: border-box; }
+body { margin: 0; font: 400 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #1e293b; background: #ffffff; }
+a { color: #2563eb; }
+code { background: #f1f5f9; padding: 2px 6px; border-radius: 6px; font-size: 14px; }
+pre { background: #0f172a; color: #e2e8f0; padding: 16px; border-radius: 12px; overflow-x: auto; font-size: 14px; line-height: 1.5; }
+pre code { background: none; padding: 0; color: inherit; }
+.site-header { max-width: 820px; margin: 0 auto; padding: 28px 18px 8px; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.site-header h1 { margin: 0; font-size: 34px; color: #0f172a; }
+.site-header p { margin: 4px 0 0; color: #475569; }
+.badge { background: #eef2ff; color: #4338ca; border: 1px solid #c7d2fe; border-radius: 999px; padding: 4px 12px; font-size: 13px; white-space: nowrap; }
+main { max-width: 820px; margin: 0 auto; padding: 8px 18px; }
+.hero h2 { font-size: 26px; line-height: 1.3; color: #0f172a; margin: 10px 0; }
+.lead { font-size: 17px; color: #334155; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0; }
+.btn-primary { display: inline-block; background: #2563eb; color: #fff; font-weight: 600; text-decoration: none; padding: 12px 22px; border-radius: 999px; }
+.btn-ghost { display: inline-block; background: #f1f5f9; color: #0f172a; font-weight: 600; text-decoration: none; padding: 12px 22px; border-radius: 999px; border: 1px solid #e2e8f0; }
+.stats { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0; }
+.stats div { flex: 1; min-width: 140px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px; text-align: center; }
+.stats strong { display: block; font-size: 22px; color: #0f172a; }
+.stats span { font-size: 13px; color: #64748b; }
+.card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px; margin: 18px 0; }
+.card h2 { margin: 0 0 8px; font-size: 20px; color: #0f172a; }
+.card h3 { margin: 14px 0 4px; font-size: 16px; color: #0f172a; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
+th { background: #eef2ff; color: #0f172a; }
+footer { max-width: 820px; margin: 0 auto; padding: 8px 18px 4px; text-align: center; color: #64748b; font-size: 14px; }
+@media (max-width: 600px) { .site-header h1 { font-size: 28px; } .hero h2 { font-size: 22px; } }
